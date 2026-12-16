@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beranda — Yayasan Berdaya Mengabdi</title>
+<meta name="description" content="Yayasan Berdaya Mengabdi: lembaga sosial yang menjembatani warga, kampus, dan mitra korporasi untuk program pemberdayaan yang tepat sasaran dan terukur.">
+<link rel="canonical" href="https://berdayamengabdi.org/">
+<link rel="icon" type="image/png" href="assets/d8dc88b12d612386d826dd41fb6d8b41.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yayasan Berdaya Mengabdi">
+<meta property="og:title" content="Beranda — Yayasan Berdaya Mengabdi">
+<meta property="og:description" content="Yayasan Berdaya Mengabdi: lembaga sosial yang menjembatani warga, kampus, dan mitra korporasi untuk program pemberdayaan yang tepat sasaran dan terukur.">
+<meta property="og:url" content="https://berdayamengabdi.org/">
+<meta property="og:image" content="https://berdayamengabdi.org/assets/20b0a63aa918ac95c3368d332e2ecaac.jpg">
+<meta property="og:locale" content="id_ID">
+<meta name="theme-color" content="#0b4a9e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Caveat:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+.book-btn{width:44px;height:44px;border-radius:999px;border:1px solid rgba(255,255,255,0.6);background:rgba(255,255,255,0.16);color:#ffffff;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:inset 0 1px 0 rgba(255,255,255,0.45),0 8px 18px rgba(4,20,60,0.25);transition:background .2s ease,transform .2s ease}
+.book-btn:hover{background:rgba(255,255,255,0.3);transform:translateY(-1px)}
+.book-btn:focus-visible{outline:3px solid #c9f59a;outline-offset:2px}
+.hero-green{background:linear-gradient(120deg,#0c1f5c,#0b4a9e 40%,#0a7c84 70%,#0f7a45);background-size:220% 220%}
+.grad-hero{background:linear-gradient(100deg,#ffffff,#d6ffb0 22%,#8ff5d0 42%,#ffffff 60%,#c9f59a 80%,#ffffff);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 18px rgba(0,30,20,0.35))}
+.num-item{display:flex;align-items:center;gap:12px}
+.num-big{display:inline-block;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;font-size:46px;line-height:1;letter-spacing:-0.03em;font-variant-numeric:tabular-nums;background:linear-gradient(100deg,#ffffff,#d6ffb0 35%,#8ff5d0 60%,#ffffff);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 14px rgba(0,25,40,0.35))}
+.num-lbl{font-size:14px;font-weight:600;line-height:1.35;color:rgba(255,255,255,0.95)}
+.book-page{position:absolute;left:23%;top:8%;width:54%;height:80%;border-radius:14px;overflow:hidden;background:#0b3d2a;transform-style:preserve-3d;transition:transform .95s cubic-bezier(.22,.8,.24,1),opacity .6s ease;box-shadow:0 30px 54px rgba(0,25,15,0.5),0 0 0 1px rgba(255,255,255,0.4);backface-visibility:hidden}
+.book-page img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.book-page::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(160deg,rgba(255,255,255,0.42),rgba(255,255,255,0.06) 30%,transparent 50%),linear-gradient(90deg,rgba(0,0,0,0.22),transparent 7%,transparent 93%,rgba(0,0,0,0.12));box-shadow:inset 0 1px 0 rgba(255,255,255,0.6);pointer-events:none}
+.orb-lime{background:radial-gradient(circle at 32% 28%,rgba(236,255,200,0.95),rgba(201,245,154,0.45) 35%,rgba(201,245,154,0.08) 65%,transparent 72%) !important}
+.orb-mint{background:radial-gradient(circle at 32% 28%,rgba(220,255,240,0.9),rgba(127,240,200,0.4) 35%,rgba(127,240,200,0.06) 65%,transparent 72%) !important}
+.cf-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,20,50,0.7),rgba(4,20,50,0.3));transition:opacity .9s ease}
+.pilar-gloss{position:relative;overflow:hidden;background:linear-gradient(160deg,#ffffff 0%,#f2fbf6 55%,#eaf4ff 100%) !important;border:1px solid rgba(255,255,255,0.95) !important;box-shadow:0 14px 34px rgba(6,60,80,0.1),inset 0 1px 0 #ffffff,inset 0 -12px 30px rgba(10,143,151,0.06) !important}
+.pilar-gloss::before{content:"";position:absolute;left:-30%;top:-60%;width:90%;height:120%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,0.95),rgba(255,255,255,0));pointer-events:none;opacity:.8}
+.pilar-gloss::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,0.75) 50%,transparent 65%);background-size:250% 100%;background-position:120% 0;pointer-events:none;transition:background-position .9s ease}
+.pilar-gloss:hover::after{background-position:-20% 0}
+.bid-list{margin:4px 0 0;padding:14px 0 0;list-style:none;display:flex;flex-direction:column;gap:9px;border-top:1px dashed rgba(10,143,151,0.3)}
+.bid-list li{display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.45;color:#10245e}
+.bid-list svg{flex-shrink:0;margin-top:2px;color:#0a9a6a}
+.pilar-gloss > *{position:relative;z-index:1}
+.soft-band{background:radial-gradient(40% 50% at 95% 10%,rgba(127,240,200,0.22),transparent 70%),radial-gradient(40% 50% at 0% 70%,rgba(11,87,176,0.1),transparent 70%),linear-gradient(180deg,#ffffff,#f1faf5 50%,#ffffff)}
+.news-band{background:radial-gradient(45% 60% at 100% 0%,rgba(201,245,154,0.3),transparent 70%),radial-gradient(45% 60% at 0% 100%,rgba(11,87,176,0.12),transparent 70%),linear-gradient(160deg,#f3fbf7,#eaf3ff 60%,#f3fbf7);background-size:100% 100%,100% 100%,200% 200%}
+.spot-bg{background:linear-gradient(180deg,#ffffff,#eefaf2 40%,#e8f2ff 100%)}
+.spot-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:opacity 1.1s ease,scale 6s ease}
+.spot-tab{position:relative;display:flex;align-items:center;gap:16px;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;padding:18px 20px 22px;border-radius:22px;border:1px solid #dfe8f0;background:rgba(255,255,255,0.8);box-shadow:0 6px 18px rgba(6,40,60,0.06);overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.spot-tab:hover{transform:translateX(4px);border-color:#9fd8b8}
+.spot-tab-on{border-color:transparent;background:linear-gradient(#ffffff,#ffffff) padding-box,linear-gradient(120deg,#0b57b0,#0a8f97,#18a058) border-box;border:2px solid transparent;box-shadow:0 16px 34px rgba(10,124,132,0.2)}
+.spot-no{flex-shrink:0;width:44px;height:44px;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;color:#0a5a34;background:#e3f7e9}
+.spot-tab-on .spot-no{color:#ffffff;background:linear-gradient(120deg,#0b57b0,#18a058)}
+.spot-prog{position:absolute;left:20px;right:20px;bottom:10px;height:3px;border-radius:999px;background:transparent;overflow:hidden}
+.spot-prog span{display:block;height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,#0a8f97,#18a058)}
+.spot-tab-on .spot-prog{background:#e3efe8}
+.read-more{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;color:#0a7a45}
+.read-more svg{transition:transform .2s ease}
+.news-card:hover .read-more svg{transform:translateX(4px)}
+.mitra-band{background:linear-gradient(110deg,#f2fbf5,#e6f3ff 50%,#f2fbf5);background-size:200% 100%}
+.marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marquee-track{display:flex;width:max-content}
+.marquee-set{display:flex;align-items:center;gap:80px;padding-right:80px}
+.mitra-logo{width:auto;display:block;filter:drop-shadow(0 6px 12px rgba(6,40,60,0.12));transition:transform .3s ease}
+.mitra-logo:hover{transform:scale(1.08)}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.hero-blob{position:absolute;border-radius:999px;filter:blur(30px);pointer-events:none}
+.glow-ball{position:absolute;border-radius:999px;pointer-events:none;background:radial-gradient(circle at 35% 30%,#e9fff3,#8ef0c4 45%,#4fd39a 75%);box-shadow:0 0 28px rgba(142,240,196,0.65),0 0 80px rgba(142,240,196,0.3)}
+.legal-badge{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;padding:9px 14px 9px 10px;border-radius:14px;background:rgba(255,255,255,0.14);border:1px solid rgba(255,255,255,0.45);box-shadow:inset 0 1px 0 rgba(255,255,255,0.4);font-size:13.5px;line-height:1.35;color:#ffffff}
+.legal-badge svg{flex-shrink:0;color:#c9f59a}
+.orb{position:absolute;border-radius:999px;pointer-events:none;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,0.75),rgba(255,255,255,0.18) 32%,rgba(255,255,255,0.04) 62%,transparent 70%);box-shadow:inset 0 0 40px rgba(255,255,255,0.18)}
+.gloss{position:relative;overflow:hidden}
+.gloss::before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(160deg,rgba(255,255,255,0.45),transparent 45%);pointer-events:none}
+a{color:#0b57b0}a:hover{color:#10245e}
+.nav-shell{background:transparent;transition:background .35s ease,box-shadow .35s ease}
+.nav-dark{--nav-fg:#ffffff}
+.nav-light,.nav-solid{--nav-fg:#10245e}
+.nav-solid{background:linear-gradient(100deg,rgba(255,255,255,0.62),rgba(232,248,240,0.62));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 6px 24px rgba(6,40,60,0.08)}
+.navlink{position:relative;display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600;font-size:15px;color:var(--nav-fg) !important;transition:opacity .25s ease}
+.navlink::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:2px;border-radius:2px;background:linear-gradient(90deg,#0b57b0,#0a8f97,#18a058);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+.nav-dark .navlink::after{background:linear-gradient(90deg,#c9f59a,#8ff5d0)}
+.nav-dark .navlink,.nav-dark .nav-cta{text-shadow:0 1px 10px rgba(0,30,20,0.35)}
+.navlink:hover{opacity:.85}
+.navlink:hover::after,.navlink-on::after{transform:scaleX(1)}
+.navlink-on{font-weight:800}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:none;font-weight:800;font-size:15px;color:var(--nav-fg) !important}
+.nav-cta svg{transition:transform .25s ease}
+.nav-cta:hover svg{transform:translateX(4px)}
+.logo-white{display:none}
+.nav-dark .logo-white{display:block}
+.nav-dark .logo-color{display:none}
+.soft-band,.news-band,.spot-bg,.mitra-band,.tt-hero,.team-band{background:transparent !important;animation:none !important}
+.page-grad{background:radial-gradient(900px 700px at 100% 1400px,rgba(127,240,200,0.22),transparent 70%),radial-gradient(900px 700px at 0% 2400px,rgba(11,87,176,0.1),transparent 70%),radial-gradient(800px 600px at 100% 3400px,rgba(201,245,154,0.22),transparent 70%),radial-gradient(900px 700px at 0% 4300px,rgba(10,143,151,0.12),transparent 70%),linear-gradient(180deg,#ffffff 0,#ffffff 900px,#eff9f3 1500px,#eaf3ff 2400px,#f1faf3 3300px,#e9f3ff 4200px,#eef9f3 5200px)}
+.site-foot{padding-top:110px;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 110px);mask-image:linear-gradient(180deg,transparent 0,#000 110px)}
+.wa-fab{position:fixed;right:24px;bottom:24px;z-index:30;display:inline-flex;align-items:center;gap:10px;height:60px;min-width:60px;padding:0 18px;box-sizing:border-box;border-radius:999px;text-decoration:none;color:#ffffff !important;background:linear-gradient(135deg,#2bd96b,#0f8f62);box-shadow:0 14px 30px rgba(6,90,60,0.4),inset 0 1px 0 rgba(255,255,255,0.45);overflow:visible;transition:gap .3s ease,box-shadow .3s ease,transform .3s ease}
+.wa-fab svg{flex-shrink:0}
+.wa-label{max-width:180px;overflow:hidden;white-space:nowrap;font-weight:800;font-size:15px;transition:max-width .35s ease}
+.wa-fab:hover,.wa-fab:focus-visible{gap:10px;transform:translateY(-3px);box-shadow:0 18px 36px rgba(6,90,60,0.5)}
+.wa-fab:hover .wa-label,.wa-fab:focus-visible .wa-label{max-width:180px}
+.wa-fab:focus-visible{outline:3px solid #10245e;outline-offset:3px}
+.wa-pop{position:fixed;right:24px;bottom:98px;z-index:31;width:300px;max-width:calc(100vw - 48px);box-sizing:border-box;display:flex;flex-direction:column;gap:12px;padding:16px;border-radius:20px;background:rgba(255,255,255,0.97);box-shadow:0 22px 50px rgba(6,40,60,0.28);border:1px solid rgba(37,211,102,0.3)}
+.wa-pop::after{content:"";position:absolute;right:30px;bottom:-8px;width:16px;height:16px;background:#ffffff;rotate:45deg;border-right:1px solid rgba(37,211,102,0.3);border-bottom:1px solid rgba(37,211,102,0.3)}
+.wa-x{position:absolute;top:8px;right:8px;width:32px;height:32px;border-radius:999px;border:0;background:#f1f5f3;color:#10245e;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.wa-ava{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#0b57b0,#18a058);display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.wa-ava img{width:28px;height:auto;display:block}
+.wa-dot{width:8px;height:8px;border-radius:999px;background:#22c55e}
+.wa-pop-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:999px;background:linear-gradient(135deg,#2bd96b,#0f8f62);color:#ffffff !important;font-weight:800;font-size:14px;text-decoration:none;box-shadow:0 10px 22px rgba(6,90,60,0.3)}
+@media (prefers-reduced-motion:no-preference){.wa-pop{animation:ybm-wapop .5s cubic-bezier(.2,.9,.3,1.2) both}.wa-dot{animation:ybm-pulse 1.6s ease-out infinite}}
+@keyframes ybm-wapop{from{opacity:0;transform:translateY(16px) scale(.92)}to{opacity:1;transform:none}}
+@keyframes ybm-pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,0.6)}100%{box-shadow:0 0 0 8px rgba(34,197,94,0)}}
+.wa-ring{position:absolute;inset:0;border-radius:inherit;border:2px solid rgba(43,217,107,0.7);pointer-events:none}
+@media (prefers-reduced-motion:no-preference){.wa-ring{animation:ybm-wa 2s ease-out infinite}}
+@keyframes ybm-wa{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.45);opacity:0}}
+.grad-text{background:linear-gradient(100deg,#0b57b0,#0a8f97 45%,#18a058 75%,#0b57b0);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn-gold{transition:transform .2s ease,box-shadow .2s ease;box-shadow:0 8px 22px rgba(10,124,132,0.28)}
+.btn-gold svg{transition:transform .2s ease}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(10,124,132,0.4)}
+.btn-gold:hover svg{transform:translateX(4px)}
+.chip{border-radius:999px !important}
+@media (prefers-reduced-motion:no-preference){
+.grad-text{animation:ybm-shift 7s ease-in-out infinite alternate}
+.blob{animation:ybm-float 14s ease-in-out infinite alternate}
+.blob2{animation-duration:10s;animation-direction:alternate-reverse}
+.aurora{background-size:200% 200% !important;animation:ybm-shift 12s ease-in-out infinite alternate}
+.hero-green{animation:ybm-shift 12s ease-in-out infinite alternate}
+.hero-blob{animation:ybm-float 12s ease-in-out infinite alternate}
+.hero-blob2{animation-duration:9s;animation-direction:alternate-reverse}
+.glow-ball{animation:ybm-ball 7s ease-in-out infinite alternate}
+.glow-ball2{animation-duration:5s;animation-delay:-2s}
+.grad-hero{animation:ybm-shift 5s ease-in-out infinite alternate}
+.drift-a{animation:ybm-drift-a 11s ease-in-out infinite alternate,ybm-glow 3.2s ease-in-out infinite alternate}
+.drift-b{animation:ybm-drift-b 9s ease-in-out infinite alternate,ybm-glow 2.6s ease-in-out infinite alternate}
+.drift-c{animation:ybm-drift-c 7s ease-in-out infinite alternate,ybm-glow 2.2s ease-in-out infinite alternate}
+.spot-tab-on .spot-prog span{animation:ybm-prog 7.2s linear forwards}
+.marquee-track{animation:ybm-marquee 32s linear infinite}
+.mitra-band{animation:ybm-shift 10s ease-in-out infinite alternate}
+.news-band{animation:ybm-green 14s ease-in-out infinite alternate}
+.grad-text{background-size:300% 100%}
+@supports (animation-timeline:view()){
+article,figure,.card-hover,.news,.pilar-card,.thumb{animation:ybm-rise linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+}
+}
+@keyframes ybm-shift{from{background-position:0% 50%}to{background-position:100% 50%}}
+@keyframes ybm-green{0%{background-position:0 0,0 0,0% 30%}100%{background-position:0 0,0 0,100% 60%}}
+@keyframes ybm-ball{0%{translate:0 0;scale:1}33%{translate:-80px 50px;scale:1.2}66%{translate:60px 110px;scale:.85}100%{translate:-30px -40px;scale:1.1}}
+@keyframes ybm-glow{from{opacity:.55;filter:blur(0)}to{opacity:1;filter:blur(1.5px)}}
+@keyframes ybm-drift-a{0%{translate:0 0;scale:1}35%{translate:140px 60px;scale:1.18}70%{translate:40px -90px;scale:.9}100%{translate:-60px 30px;scale:1.08}}
+@keyframes ybm-drift-b{0%{translate:0 0;scale:1}40%{translate:-120px 80px;scale:1.15}100%{translate:-30px -70px;scale:.92}}
+@keyframes ybm-drift-c{0%{translate:0 0;scale:1}50%{translate:90px -100px;scale:1.35}100%{translate:-50px -30px;scale:.85}}
+@keyframes ybm-float-y{from{translate:0 4px}to{translate:0 -10px}}
+@keyframes ybm-breathe{from{scale:1}to{scale:1.08}}
+@keyframes ybm-prog{from{width:0}to{width:100%}}
+@keyframes ybm-marquee{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@keyframes ybm-bob{from{translate:0 0}to{translate:0 -14px}}
+@keyframes ybm-float{from{transform:translate(0,0) scale(1)}to{transform:translate(-36px,28px) scale(1.08)}}
+@keyframes ybm-rise{from{opacity:0;translate:0 28px}to{opacity:1;translate:0 0}}
+.card-hover{transition:transform .2s ease, box-shadow .2s ease}
+.card-hover:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(0,31,125,0.14)}
+.btn-gold:active{transform:translateY(0)}
+.btn-line:hover{background:#0b57b0 !important;color:#ffffff !important}
+</style>
+<style>[hidden]{display:none !important}</style>
+</head>
+<body data-page="Main">
+<div class="page-grad" style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #10245e;">
+
+  <!-- NAV -->
+  <header class="nav-shell nav-dark" style="position: sticky; top: 0; z-index: 20;">
+    <nav aria-label="Navigasi utama" style="max-width: 1280px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 28px;">
+      <a href="index.html" aria-label="Beranda Yayasan Berdaya Mengabdi" style="display: flex; align-items: center; min-height: 44px;">
+        <img class="logo-color" src="assets/d8dc88b12d612386d826dd41fb6d8b41.png" alt="Logo Yayasan Berdaya Mengabdi" style="height: 52px; width: auto;">
+        <img class="logo-white" src="assets/ee90ed6bd76b442a549b40dff0baef09.png" alt="Logo Yayasan Berdaya Mengabdi" style="height: 50px; width: auto;">
+      </a>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 26px;">
+        <a class="navlink navlink-on" href="index.html" aria-current="page">Beranda</a>
+        <a class="navlink" href="tentang.html">Tentang Kami</a>
+        <a class="navlink" href="team.html">Our Team</a>
+        <a class="navlink" href="program.html">Program</a>
+        <a class="navlink" href="kegiatan.html">Berita &amp; Kegiatan</a>
+        <a class="navlink" href="kontak.html">Kontak</a>
+      </div>
+      <a class="nav-cta" href="kontak.html">Ajak Berkolaborasi <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-green" style="position: relative; overflow: hidden; color: #ffffff; margin-top: -82px;">
+          <img data-list="heroSlides" data-i="0" class="spot-img" src="assets/20b0a63aa918ac95c3368d332e2ecaac.jpg" alt="" style="opacity: 1; scale: 1.06;">
+    
+      <img data-list="heroSlides" data-i="1" class="spot-img" src="assets/a35f0c82de634309849dc19c0e93f0c6.jpg" alt="" style="opacity: 0; scale: 1;">
+    
+      <img data-list="heroSlides" data-i="2" class="spot-img" src="assets/2f24296c4a6ba02ea23d4ae66e8a30d5.jpg" alt="" style="opacity: 0; scale: 1;">
+    
+      <img data-list="heroSlides" data-i="3" class="spot-img" src="assets/c70a24dd39c121d3dec67da5f9818e88.jpg" alt="" style="opacity: 0; scale: 1;">
+    
+      <img data-list="heroSlides" data-i="4" class="spot-img" src="assets/75b442bd2bcada54f449b9a74b654537.jpg" alt="" style="opacity: 0; scale: 1;">
+    
+      <img data-list="heroSlides" data-i="5" class="spot-img" src="assets/4de8cd7d19d5fee3df24c75e59c47f27.jpg" alt="" style="opacity: 0; scale: 1;">
+    
+
+    <div aria-hidden="true" class="hero-green" style="position: absolute; inset: 0; opacity: 0.82;"></div>
+    <div aria-hidden="true" class="hero-blob" style="right: -140px; bottom: -200px; width: 560px; height: 560px; background: rgba(110,150,255,0.2);"></div>
+    <div aria-hidden="true" class="hero-blob hero-blob2" style="left: -100px; top: 120px; width: 380px; height: 380px; background: rgba(24,168,107,0.22);"></div>
+    <div aria-hidden="true" class="glow-ball" style="right: 22%; top: 96px; width: 110px; height: 110px;"></div>
+    <div aria-hidden="true" class="glow-ball glow-ball2" style="left: 40%; bottom: 150px; width: 64px; height: 64px;"></div>
+    <div aria-hidden="true" class="orb drift-a" style="width: 360px; height: 360px; left: -120px; top: 30px;"></div>
+    <div aria-hidden="true" class="orb drift-b" style="width: 230px; height: 230px; right: 3%; top: 10px;"></div>
+    <div aria-hidden="true" class="orb drift-c" style="width: 130px; height: 130px; left: 46%; top: 60%;"></div>
+    <div aria-hidden="true" class="orb drift-b" style="width: 80px; height: 80px; left: 30%; top: 14%;"></div>
+    <div aria-hidden="true" class="orb drift-a" style="width: 160px; height: 160px; right: 18%; top: 58%;"></div>
+    <div aria-hidden="true" class="orb drift-c orb-lime" style="width: 70px; height: 70px; left: 8%; top: 70%;"></div>
+    <div aria-hidden="true" class="orb drift-b orb-mint" style="width: 110px; height: 110px; left: 58%; top: 8%;"></div>
+    <div aria-hidden="true" class="orb drift-a orb-lime" style="width: 46px; height: 46px; right: 8%; top: 44%;"></div>
+    <div style="position: relative; z-index: 1; max-width: 1320px; margin: 0 auto; padding: 150px 24px 200px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center;">
+
+      <!-- Kiri: judul, ajakan, infografis -->
+      <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 22px; max-width: 720px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff;">Yayasan Berdaya Mengabdi</span>
+          <span aria-hidden="true" style="width: 48px; height: 2px; background: #c9f59a; border-radius: 2px;"></span>
+        </div>
+        <h1 class="grad-hero" style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: clamp(42px, 5.4vw, 72px); line-height: 1.04; letter-spacing: -0.025em;">Mari Berdaya,<br>Mari Mengabdi.</h1>
+        <p style="margin: 0; font-size: 19px; line-height: 1.6; color: rgba(255,255,255,0.94); text-wrap: pretty;">Bersama masyarakat, kampus, dan mitra korporasi, kami menjalankan program pemberdayaan, kepemudaan, riset sosial, dan inovasi kreatif yang benar-benar sampai ke lapangan.</p>
+        <div class="legal-badge"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg><span><strong>Yayasan resmi berbadan hukum</strong><br>SK Kemenkumham AHU-0013674.AH.01.04.Tahun 2026</span></div>
+        <p style="margin: 0; font-family: Caveat, 'Plus Jakarta Sans', cursive; font-weight: 700; font-size: clamp(28px, 2.8vw, 36px); line-height: 1.15; color: #ffffff; text-shadow: 0 2px 14px rgba(0,30,20,0.45);">Siap bergerak bersama untuk Indonesia yang lebih berdaya?</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 4px;">
+          <a class="btn-gold gloss" href="program.html" style="background: linear-gradient(110deg, #ffffff, #eafbef); color: #0a5a34; text-decoration: none; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: 16px; padding: 15px 28px; border-radius: 999px; display: inline-flex; align-items: center; gap: 10px; min-height: 52px; box-sizing: border-box; box-shadow: 0 14px 30px rgba(0,30,20,0.35), inset 0 -3px 0 rgba(10,90,52,0.12);">Lihat Program
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+          </a>
+          <a class="gloss" href="kontak.html" style="background: rgba(255,255,255,0.12); color: #ffffff; text-decoration: none; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: 16px; padding: 15px 28px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,0.75); display: inline-flex; align-items: center; min-height: 52px; box-sizing: border-box; box-shadow: 0 14px 30px rgba(0,30,20,0.22);">Ajak Berkolaborasi</a>
+        </div>
+
+        <!-- Infografis -->
+        <div style="display: flex; flex-wrap: wrap; gap: 14px 36px; padding-top: 14px;">
+          <div class="num-item" style="animation-delay: 0s;"><span class="num-big" data-count="n1">17.000+</span><span class="num-lbl">Relawan &amp; penerima<br>manfaat 2019–2026</span></div>
+          <div class="num-item" style="animation-delay: -1.2s;"><span class="num-big" data-count="n2">11.000+</span><span class="num-lbl">Relawan<br>sejak 2019</span></div>
+          <div class="num-item" style="animation-delay: -2.4s;"><span class="num-big" data-count="n3">4</span><span class="num-lbl">Bidang<br>program</span></div>
+          <div class="num-item" style="animation-delay: -3.6s;"><span class="num-big" data-count="n4">7</span><span class="num-lbl">Tahun<br>mengabdi</span></div>
+        </div>
+      </div>
+
+    </div>
+    <div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 220px; background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(240,250,244,0.55) 55%, #ffffff); pointer-events: none;"></div>
+  </section>
+
+  <div class="soft-band">
+  <!-- EMPAT PILAR -->
+  <section style="max-width: 1240px; margin: 0 auto; padding: 88px 24px 40px; display: flex; flex-direction: column; gap: 40px;">
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center;">
+      <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: #0b57b0; text-transform: uppercase;">Empat Bidang Berdaya</span>
+      <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: clamp(28px, 3.2vw, 40px); line-height: 1.15; color: #10245e;">Berkarya untuk Dampak yang Lebih Luas</h2>
+      <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4a5680; max-width: 640px;">Setiap program yayasan berjalan di bawah salah satu dari empat bidang ini.</p>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 20px;">
+      <a class="card-hover pilar-gloss" href="program.html" style="text-decoration: none; border-radius: 28px; padding: 28px 24px; display: flex; flex-direction: column; gap: 14px;">
+        <div style="height: 72px; display: flex; align-items: center;"><img src="assets/063ca55ed24f3bcf5f5e08710af81fb6.png" alt="Logo Abdi Daya" style="height: 64px; width: auto; display: block;"></div>
+        <h3 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: 20px; color: #10245e;">Abdi Daya</h3>
+        <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4a5680; font-style: italic;">Pemberdayaan masyarakat, pendampingan, dan pengembangan potensi lokal.</p>
+        <ul class="bid-list"><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Pemberdayaan &amp; penguatan kapasitas masyarakat</li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Pengembangan ekonomi &amp; usaha lokal</li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Pendidikan, kesehatan, dan lingkungan</li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Pendampingan &amp; pelaksanaan program sosial</li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Filantropi &amp; penyaluran bantuan</li></ul>
+      </a>
+      <a class="card-hover pilar-gloss" href="program.html" style="text-decoration: none; border-radius: 28px; padding: 28px 24px; display: flex; flex-direction: column; gap: 14px;">
+        <div style="height: 72px; display: flex; align-items: center;"><img src="assets/c7b2323ae1908236ef0a293206eb987e.png" alt="Logo Daya Muda" style="height: 64px; width: auto; display: block;"></div>
+        <h3 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: 20px; color: #10245e;">Daya Muda</h3>
+        <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4a5680; font-style: italic;">Kepemudaan, kepemimpinan, kerelawanan, dan inovasi sosial.</p>
+        <ul class="bid-list"><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Pengembangan potensi, bakat, dan minat</li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Pelatihan kepemimpinan, kesiapan kerja, dan kewirausahaan</li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Pendampingan komunitas &amp; manajemen relawan</li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Inovasi &amp; proyek sosial pemuda</li></ul>
+      </a>
+      <a class="card-hover pilar-gloss" href="program.html" style="text-decoration: none; border-radius: 28px; padding: 28px 24px; display: flex; flex-direction: column; gap: 14px;">
+        <div style="height: 72px; display: flex; align-items: center;"><img src="assets/0ef8b3e2e464fbda0f1b2e41e7018d54.png" alt="Logo Daya Research" style="height: 64px; width: auto; display: block;"></div>
+        <h3 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: 20px; color: #10245e;">Daya Research</h3>
+        <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4a5680; font-style: italic;">Riset, konsultansi, pelatihan, pemetaan sosial, dan pengukuran dampak.</p>
+        <ul class="bid-list"><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Riset dan penelitian sosial</li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Social mapping &amp; stakeholder engagement</li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Analisis SROI, monitoring, dan evaluasi</li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Kerangka program (LFA/TOC)</li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Konsultansi &amp; pelatihan TJSL/CSR/ESG</li></ul>
+      </a>
+      <a class="card-hover pilar-gloss" href="program.html" style="text-decoration: none; border-radius: 28px; padding: 28px 24px; display: flex; flex-direction: column; gap: 14px;">
+        <div style="height: 72px; display: flex; align-items: center;"><img src="assets/ea0e470009b96b5c43389606ad25f4f3.png" alt="Logo Daya Kreatif" style="height: 64px; width: auto; display: block;"></div>
+        <h3 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: 20px; color: #10245e;">Daya Kreatif</h3>
+        <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4a5680; font-style: italic;">Desain kreatif, produksi konten, media digital, dan komunikasi sosial.</p>
+        <ul class="bid-list"><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Branding &amp; desain grafis</li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Media sosial &amp; digital marketing</li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Konten foto, video, multimedia, dan animasi</li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Strategi komunikasi &amp; kampanye sosial</li><li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Website, media digital, dan event</li></ul>
+      </a>
+    </div>
+  </section>
+
+  <!-- TENTANG RINGKAS -->
+  <section style="max-width: 1240px; margin: 0 auto; padding: 48px 24px 88px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: 56px; align-items: center;">
+    <figure style="margin: 0; position: relative; border-radius: 36px 36px 10px 10px; overflow: hidden; background: #dfe5f5; height: 440px;">
+      <img src="assets/2f24296c4a6ba02ea23d4ae66e8a30d5.jpg" alt="Pemetaan sosial bersama warga, Pelatihan KSI hari kedua" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+    </figure>
+    <div style="display: flex; flex-direction: column; gap: 20px;">
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: #0b57b0; text-transform: uppercase;">Tentang Kami</span>
+        <span aria-hidden="true" style="width: 48px; height: 2px; background: #7ac142;"></span>
+      </div>
+      <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: clamp(28px, 3.2vw, 40px); line-height: 1.15; color: #10245e;">Berawal dari Komunitas, Kini Hadir untuk Negeri</h2>
+      <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #4a5680; text-wrap: pretty;">Berdiri sebagai komunitas sosial pada 2019 dan resmi berbadan hukum sebagai yayasan pada 2026, Berdaya Mengabdi tumbuh dari semangat pengabdian dan kolaborasi. Kami bekerja langsung bersama warga, relawan, dan mitra korporasi, dari posko tanggap karhutla di Kalimantan Barat sampai pelatihan bagi penyandang disabilitas netra di Semarang.</p>
+      <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px;">
+        <li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.5;"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b57b0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 1px;"><circle cx="12" cy="12" r="9"></circle><path d="M8 12l3 3 5-6"></path></svg>Program dirancang dari pemetaan kebutuhan warga</li>
+        <li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.5;"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b57b0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 1px;"><circle cx="12" cy="12" r="9"></circle><path d="M8 12l3 3 5-6"></path></svg>Pelaksanaan lapangan dengan dokumentasi terbuka</li>
+        <li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.5;"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b57b0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 1px;"><circle cx="12" cy="12" r="9"></circle><path d="M8 12l3 3 5-6"></path></svg>Laporan dampak untuk setiap mitra</li>
+      </ul>
+      <a class="btn-line" href="tentang.html" style="align-self: flex-start; color: #0b57b0; text-decoration: none; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 700; font-size: 15px; padding: 12px 22px; border-radius: 999px; border: 2px solid #0b57b0; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box;">Pelajari Lebih Lanjut
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+      </a>
+    </div>
+  </section>
+
+  </div>
+
+  <!-- DAMPAK -->
+  <section style="max-width: 1240px; margin: 0 auto; padding: 24px 24px 0;">
+    <div class="aurora gloss" style="background: linear-gradient(120deg, #0c1f5c, #0b4a9e 40%, #0a7c84 70%, #0f7a45); position: relative; overflow: hidden; border-radius: 32px; box-shadow: 0 24px 50px rgba(6,40,80,0.25);">
+    <div aria-hidden="true" style="position: absolute; right: -120px; top: -160px; width: 420px; height: 420px; border-radius: 999px; background: rgba(110,150,255,0.18);"></div>
+    <div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 64px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 28px; align-items: start;">
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: #8ef0c4; text-transform: uppercase;">Dampak 2019–2026</span>
+        <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: 30px; line-height: 1.2; color: #ffffff;">Yang Sudah Kami Hadirkan</h2>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px; border-left: 1px solid rgba(255,255,255,0.3); padding-left: 24px;">
+        <span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: 44px; color: #8ef0c4; line-height: 1;">17.000+</span>
+        <span style="font-size: 15px; color: rgba(255,255,255,0.86);">relawan &amp; penerima manfaat 2019–2026</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px; border-left: 1px solid rgba(255,255,255,0.3); padding-left: 24px;">
+        <span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: 44px; color: #ffffff; line-height: 1;">11.000+</span>
+        <span style="font-size: 15px; color: rgba(255,255,255,0.86);">relawan bergerak sejak 2019</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px; border-left: 1px solid rgba(255,255,255,0.3); padding-left: 24px;">
+        <span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: 44px; color: #ffffff; line-height: 1;">5</span>
+        <span style="font-size: 15px; color: rgba(255,255,255,0.86);">program lapangan terdokumentasi 2026</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px; border-left: 1px solid rgba(255,255,255,0.3); padding-left: 24px;">
+        <span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: 44px; color: #ffffff; line-height: 1;">4</span>
+        <span style="font-size: 15px; color: rgba(255,255,255,0.86);">mitra korporasi &amp; yayasan</span>
+      </div>
+    </div>
+  </div>
+  </section>
+
+  <!-- PROGRAM UNGGULAN -->
+  <section class="spot-bg" style="position: relative; overflow: hidden;">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 36px;">
+      <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px;">
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #0a7a45; text-transform: uppercase;">Program Kami</span>
+          <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.12; color: #10245e;">Aksi Nyata di <span class="grad-text">Lapangan</span></h2>
+        </div>
+        <a href="program.html" style="font-weight: 700; font-size: 15px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 44px;">Semua Program
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+        </a>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch;">
+        <div class="spot-stage" id="spotStage" style="flex: 999 1 560px; min-width: 0; position: relative; min-height: 460px; border-radius: 32px; overflow: hidden; background: #0b3d2a;">
+                      <img data-list="spotSlides" data-i="0" class="spot-img" src="assets/20b0a63aa918ac95c3368d332e2ecaac.jpg" alt="" style="opacity: 1; scale: 1.08;">
+          
+            <img data-list="spotSlides" data-i="1" class="spot-img" src="assets/c43237a5749a350affd8bb47b9b1b83c.jpg" alt="" style="opacity: 0; scale: 1;">
+          
+            <img data-list="spotSlides" data-i="2" class="spot-img" src="assets/56b04f036d518091b5df6a1cd21322df.jpg" alt="" style="opacity: 0; scale: 1;">
+          
+            <img data-list="spotSlides" data-i="3" class="spot-img" src="assets/4de8cd7d19d5fee3df24c75e59c47f27.jpg" alt="" style="opacity: 0; scale: 1;">
+          
+
+          <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(4,30,20,0) 35%, rgba(4,30,20,0.85));"></div>
+          <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 32px; display: flex; flex-direction: column; gap: 10px; color: #ffffff;">
+            <span style="align-self: flex-start; font-size: 12px; font-weight: 800; color: #0a5a34; background: #c9f59a; border-radius: 999px; padding: 6px 12px;" data-spot="tag">Abdi Daya</span>
+            <h3 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: clamp(24px, 2.6vw, 32px); line-height: 1.2;" data-spot="title">Peduli Karhutla Pontianak</h3>
+            <p style="margin: 0; font-size: 16px; line-height: 1.6; color: rgba(255,255,255,0.92); max-width: 560px;" data-spot="desc">Distribusi air bersih bersama PMI dan dukungan kesehatan bagi warga terdampak kabut asap, bagian dari Pelindo Group Peduli Karhutla Kalimantan.</p>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+              <span style="font-size: 14px; color: rgba(255,255,255,0.88);" data-spot="meta">Pontianak, Kalimantan Barat · September 2026</span>
+              <div aria-hidden="true" style="display: flex; gap: 6px;">
+                                  <span data-list="spotDots" data-i="0" style="width: 26px; height: 6px; border-radius: 999px; background: #c9f59a; transition: width .4s ease;"></span>
+                
+                  <span data-list="spotDots" data-i="1" style="width: 8px; height: 6px; border-radius: 999px; background: rgba(255,255,255,0.5); transition: width .4s ease;"></span>
+                
+                  <span data-list="spotDots" data-i="2" style="width: 8px; height: 6px; border-radius: 999px; background: rgba(255,255,255,0.5); transition: width .4s ease;"></span>
+                
+                  <span data-list="spotDots" data-i="3" style="width: 8px; height: 6px; border-radius: 999px; background: rgba(255,255,255,0.5); transition: width .4s ease;"></span>
+                
+
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px;">
+                      <button data-list="spotTabs" data-i="0" type="button" class="spot-tab spot-tab-on" aria-pressed="true">
+              <span class="spot-no">01</span>
+              <span style="display: flex; flex-direction: column; gap: 4px; min-width: 0;">
+                <strong style="font-size: 17px; line-height: 1.3; color: #10245e;">Peduli Karhutla Pontianak</strong>
+                <span style="font-size: 13px; color: #4a5680;">Abdi Daya · Pontianak, Kalimantan Barat · September 2026</span>
+              </span>
+              <span class="spot-prog" aria-hidden="true"><span></span></span>
+            </button>
+          
+            <button data-list="spotTabs" data-i="1" type="button" class="spot-tab " aria-pressed="false">
+              <span class="spot-no">02</span>
+              <span style="display: flex; flex-direction: column; gap: 4px; min-width: 0;">
+                <strong style="font-size: 17px; line-height: 1.3; color: #10245e;">Tanggap Karhutla Mempawah</strong>
+                <span style="font-size: 13px; color: #4a5680;">Abdi Daya · Mempawah, Kalimantan Barat · September 2026</span>
+              </span>
+              <span class="spot-prog" aria-hidden="true"><span></span></span>
+            </button>
+          
+            <button data-list="spotTabs" data-i="2" type="button" class="spot-tab " aria-pressed="false">
+              <span class="spot-no">03</span>
+              <span style="display: flex; flex-direction: column; gap: 4px; min-width: 0;">
+                <strong style="font-size: 17px; line-height: 1.3; color: #10245e;">Pelatihan &amp; Workshop Social Mapping KSI</strong>
+                <span style="font-size: 13px; color: #4a5680;">Daya Research · 24–25 September 2026</span>
+              </span>
+              <span class="spot-prog" aria-hidden="true"><span></span></span>
+            </button>
+          
+
+          <a class="gloss" href="program.html" style="margin-top: auto; border-radius: 22px; padding: 22px; text-decoration: none; color: #ffffff; background: linear-gradient(120deg, #0b57b0, #0a8f97 55%, #18a058); display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; box-shadow: 0 14px 30px rgba(10,124,132,0.3);">
+            <span style="font-weight: 800; font-size: 16px;">Lihat semua program yayasan</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MITRA -->
+  <section class="mitra-band">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 28px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center;">
+      <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: 30px; color: #10245e;">Mitra Kerja Sama Yayasan</h2>
+      <p style="margin: 0; font-size: 16px; color: #4a5680;">Bersama mitra strategis untuk dampak yang lebih besar</p>
+    </div>
+    <div class="marquee" style="padding: 20px 0 76px;">
+      <div class="marquee-track">
+        <div class="marquee-set">
+          <img class="mitra-logo" src="assets/89f9d9799b9461704d9f9976d00c3263.png" alt="PT Pelindo" style="height: 46px;">
+          <img class="mitra-logo" src="assets/743b925a8f8a34812cdb6fe81c397cf3.png" alt="PT Pelindo Sinergi Lokaseva" style="height: 50px;">
+          <img class="mitra-logo" src="assets/6b39aab5d81b569b1d927e09641782fc.png" alt="Asuransi Astra" style="height: 76px;">
+          <img class="mitra-logo" src="assets/b3362e24407c1f6e0bac01e416846208.png" alt="Yayasan Amaliah Astra" style="height: 50px;">
+          <img class="mitra-logo" src="assets/89f9d9799b9461704d9f9976d00c3263.png" alt="" style="height: 46px;">
+          <img class="mitra-logo" src="assets/743b925a8f8a34812cdb6fe81c397cf3.png" alt="" style="height: 50px;">
+          <img class="mitra-logo" src="assets/6b39aab5d81b569b1d927e09641782fc.png" alt="" style="height: 76px;">
+          <img class="mitra-logo" src="assets/b3362e24407c1f6e0bac01e416846208.png" alt="" style="height: 50px;">
+        </div>
+        <div class="marquee-set" aria-hidden="true">
+          <img class="mitra-logo" src="assets/89f9d9799b9461704d9f9976d00c3263.png" alt="" style="height: 46px;">
+          <img class="mitra-logo" src="assets/743b925a8f8a34812cdb6fe81c397cf3.png" alt="" style="height: 50px;">
+          <img class="mitra-logo" src="assets/6b39aab5d81b569b1d927e09641782fc.png" alt="" style="height: 76px;">
+          <img class="mitra-logo" src="assets/b3362e24407c1f6e0bac01e416846208.png" alt="" style="height: 50px;">
+          <img class="mitra-logo" src="assets/89f9d9799b9461704d9f9976d00c3263.png" alt="" style="height: 46px;">
+          <img class="mitra-logo" src="assets/743b925a8f8a34812cdb6fe81c397cf3.png" alt="" style="height: 50px;">
+          <img class="mitra-logo" src="assets/6b39aab5d81b569b1d927e09641782fc.png" alt="" style="height: 76px;">
+          <img class="mitra-logo" src="assets/b3362e24407c1f6e0bac01e416846208.png" alt="" style="height: 50px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BERITA -->
+  <section class="news-band">
+  <div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 36px;">
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px;">
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: #0b57b0; text-transform: uppercase;">Berita &amp; Kegiatan</span>
+        <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: clamp(28px, 3.2vw, 40px); line-height: 1.15; color: #10245e;">Kabar Terbaru dari Lapangan</h2>
+      </div>
+      <a href="kegiatan.html" style="font-weight: 700; font-size: 15px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 44px;">Lihat Semua
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+      </a>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); gap: 24px;">
+      <a class="card-hover news-card pilar-gloss" href="kegiatan.html#berita-ksi-praktik" style="text-decoration: none; border-radius: 24px; overflow: hidden; background: #ffffff; border: 1px solid #e8ecf8; display: flex; flex-direction: column;">
+        <div style="position: relative;">
+          <img src="assets/00994f4eb42e88c1ae3e843b33646454.jpg" alt="Praktik pemetaan sosial bersama warga" style="width: 100%; height: 210px; object-fit: cover; display: block; background: #dfe5f5;">
+          <span style="position: absolute; left: 14px; bottom: 14px; background: #ffffff; color: #10245e; font-size: 12px; font-weight: 700; padding: 6px 10px; border-radius: 999px;">25 Sep 2026</span>
+        </div>
+        <div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 14px; flex: 1;"><h3 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 700; font-size: 17px; line-height: 1.35; color: #10245e;">Peserta Pelatihan KSI Praktik Pemetaan Sosial Bersama Warga</h3><span class="read-more">Baca selengkapnya <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></div>
+      </a>
+      <a class="card-hover news-card pilar-gloss" href="kegiatan.html#berita-karhutla" style="text-decoration: none; border-radius: 24px; overflow: hidden; background: #ffffff; border: 1px solid #e8ecf8; display: flex; flex-direction: column;">
+        <div style="position: relative;">
+          <img src="assets/ce72e8f82f0a0bbac3ffe61b62c6403c.jpg" alt="Relawan menyiapkan paket bantuan di Mempawah" style="width: 100%; height: 210px; object-fit: cover; display: block; background: #dfe5f5;">
+          <span style="position: absolute; left: 14px; bottom: 14px; background: #ffffff; color: #10245e; font-size: 12px; font-weight: 700; padding: 6px 10px; border-radius: 999px;">20 Sep 2026</span>
+        </div>
+        <div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 14px; flex: 1;"><h3 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 700; font-size: 17px; line-height: 1.35; color: #10245e;">Tim Siapkan Paket Bantuan untuk Warga Terdampak Kabut Asap di Mempawah</h3><span class="read-more">Baca selengkapnya <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></div>
+      </a>
+      <a class="card-hover news-card pilar-gloss" href="kegiatan.html#berita-pijar" style="text-decoration: none; border-radius: 24px; overflow: hidden; background: #ffffff; border: 1px solid #e8ecf8; display: flex; flex-direction: column;">
+        <div style="position: relative;">
+          <img src="assets/a35f0c82de634309849dc19c0e93f0c6.jpg" alt="Peserta program Pijar di Semarang" style="width: 100%; height: 210px; object-fit: cover; display: block; background: #dfe5f5;">
+          <span style="position: absolute; left: 14px; bottom: 14px; background: #ffffff; color: #10245e; font-size: 12px; font-weight: 700; padding: 6px 10px; border-radius: 999px;">4 Sep 2026</span>
+        </div>
+        <div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 14px; flex: 1;"><h3 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 700; font-size: 17px; line-height: 1.35; color: #10245e;">Pijar: Dukungan Pengembangan Kapasitas Disabilitas Netra Kota Semarang</h3><span class="read-more">Baca selengkapnya <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></div>
+      </a>
+    </div>
+  </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="max-width: 1240px; margin: 0 auto; padding: 0 24px 88px;">
+    <div class="aurora" style="position: relative; overflow: hidden; background: linear-gradient(110deg, #0b57b0, #0a7c84 60%, #1c8f55); border-radius: 24px; padding: 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px;">
+      <div aria-hidden="true" style="position: absolute; right: -60px; bottom: -120px; width: 300px; height: 300px; border-radius: 999px; background: rgba(255,255,255,0.08);"></div>
+      <div style="position: relative; display: flex; flex-direction: column; gap: 10px; max-width: 640px;">
+        <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; font-size: 30px; line-height: 1.2; color: #ffffff;">Mari Berkolaborasi Bersama Kami</h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: rgba(255,255,255,0.9);">Punya program CSR, riset sosial, atau kegiatan kepemudaan? Kami bantu rancang dan jalankan sampai laporan dampaknya.</p>
+      </div>
+      <a class="btn-gold" href="kontak.html" style="position: relative; background: #ffffff; color: #10245e; text-decoration: none; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 700; font-size: 16px; padding: 16px 28px; border-radius: 999px; display: inline-flex; align-items: center; gap: 10px; min-height: 52px; box-sizing: border-box; box-shadow: 0 0 24px rgba(142,240,196,0.45);">Hubungi Kami
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-foot" style="background: linear-gradient(120deg, #0c1f5c, #0b4a9e 45%, #0a7c84 75%, #0f7a45); color: rgba(255,255,255,0.86);">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 56px 24px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 32px;">
+      <div style="display: flex; flex-direction: column; gap: 14px;">
+        <img src="assets/8f88a50d2fcfde3ae1cc83e5fed100b8.png" alt="Logo Yayasan Berdaya Mengabdi" style="width: 96px; height: auto; display: block;">
+        <p style="margin: 0; font-size: 14px; line-height: 1.6;">Mari Berdaya, Mari Mengabdi.<br><strong style="color: #c9f59a;">#DatangDariHati</strong></p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px;">
+        <span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 700; color: #ffffff; font-size: 15px;">Jelajahi</span>
+        <a href="tentang.html" style="color: rgba(255,255,255,0.86); text-decoration: none;">Tentang Kami</a>
+        <a href="team.html" style="color: rgba(255,255,255,0.86); text-decoration: none;">Our Team</a>
+        <a href="program.html" style="color: rgba(255,255,255,0.86); text-decoration: none;">Program</a>
+        <a href="kegiatan.html" style="color: rgba(255,255,255,0.86); text-decoration: none;">Berita &amp; Kegiatan</a>
+        <a href="kontak.html" style="color: rgba(255,255,255,0.86); text-decoration: none;">Kontak</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px; line-height: 1.6;">
+        <span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 700; color: #ffffff; font-size: 15px;">Kontak</span>
+        <a href="mailto:yayasanberdayamengabdi@gmail.com" style="color: rgba(255,255,255,0.86);">yayasanberdayamengabdi@gmail.com</a>
+        <a href="https://wa.me/6285111460080" target="_blank" rel="noopener" style="color: rgba(255,255,255,0.86);">WA 0851-1146-0080</a>
+        <span>Jl. Wonderland Palace Blok F No. 1, RT 006/RW 005, Kel. Tengah, Kec. Cibinong, Kabupaten Bogor, Jawa Barat 16914</span>
+        <span>berdayamengabdi.org</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px; font-size: 14px;">
+        <span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 700; color: #ffffff; font-size: 15px;">Ikuti Kami</span>
+        <div style="display: flex; gap: 10px;">
+          <a href="https://instagram.com/berdayamengabdi" target="_blank" rel="noopener" aria-label="Instagram @berdayamengabdi" style="width: 44px; height: 44px; border-radius: 999px; background: rgba(255,255,255,0.12); display: flex; align-items: center; justify-content: center; color: #ffffff;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg></a>
+        </div>
+      </div>
+    </div>
+    <div style="max-width: 1240px; margin: 0 auto; padding: 20px 24px 32px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 13px;">© 2026 Yayasan Berdaya Mengabdi · Berbadan hukum · SK AHU-0013674.AH.01.04.Tahun 2026</div>
+  </footer>
+  <div id="if-waPop" hidden>
+    <div class="wa-pop" role="dialog" aria-label="Chat dengan Yayasan Berdaya Mengabdi lewat WhatsApp">
+      <button type="button" class="wa-x" id="waClose" aria-label="Tutup pesan WhatsApp"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <span class="wa-ava"><img src="assets/ee90ed6bd76b442a549b40dff0baef09.png" alt=""></span>
+        <span style="display: flex; flex-direction: column; gap: 2px;"><strong style="font-size: 14px; color: #10245e;">Tim Berdaya Mengabdi</strong><span style="font-size: 12px; color: #0a7a45; font-weight: 700; display: inline-flex; align-items: center; gap: 6px;"><span class="wa-dot" aria-hidden="true"></span>Siap membantu via WhatsApp</span></span>
+      </div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #10245e; background: #eef9f2; border-radius: 4px 14px 14px 14px; padding: 10px 12px;">Halo! Ada yang ingin ditanyakan soal program, kolaborasi, atau jadi relawan? Chat kami langsung.</p>
+      <a class="wa-pop-btn" href="https://wa.me/6285111460080?text=Halo%20Yayasan%20Berdaya%20Mengabdi%2C%20saya%20ingin%20bertanya%20tentang%20program%20dan%20kolaborasi." target="_blank" rel="noopener">Mulai chat di WhatsApp</a>
+    </div>
+  </div>
+  <a class="wa-fab" href="https://wa.me/6285111460080?text=Halo%20Yayasan%20Berdaya%20Mengabdi%2C%20saya%20ingin%20bertanya%20tentang%20program%20dan%20kolaborasi." target="_blank" rel="noopener" aria-label="Chat WhatsApp Yayasan Berdaya Mengabdi">
+    <span aria-hidden="true" class="wa-ring"></span>
+    <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.3A8.5 8.5 0 1 1 20.5 11.5z"></path><path d="M9 8.5c.3 2.7 2.8 5.2 5.5 5.5l1-1.4-1.9-1-.8.8a4 4 0 0 1-2.2-2.2l.8-.8-1-1.9z"></path></svg>
+    <span class="wa-label">Chat WhatsApp</span>
+  </a>
+</div>
+<script>window.YBM = {"page": "Main", "data": {"programs": [{"tag": "Abdi Daya", "title": "Peduli Karhutla Pontianak", "meta": "Pontianak, Kalimantan Barat · September 2026", "desc": "Distribusi air bersih bersama PMI dan dukungan kesehatan bagi warga terdampak kabut asap, bagian dari Pelindo Group Peduli Karhutla Kalimantan.", "photos": ["assets/20b0a63aa918ac95c3368d332e2ecaac.jpg", "assets/c43237a5749a350affd8bb47b9b1b83c.jpg", "assets/56b04f036d518091b5df6a1cd21322df.jpg", "assets/4de8cd7d19d5fee3df24c75e59c47f27.jpg"]}, {"tag": "Abdi Daya", "title": "Tanggap Karhutla Mempawah", "meta": "Mempawah, Kalimantan Barat · September 2026", "desc": "Air bersih, paket makanan, masker, dan posko bagi warga desa yang terpapar kabut asap.", "photos": ["assets/c70a24dd39c121d3dec67da5f9818e88.jpg", "assets/ce72e8f82f0a0bbac3ffe61b62c6403c.jpg", "assets/a75b4a1876b4f62d0db2e83dad4650d6.jpg", "assets/f49d39642e8211e97437fa776735d0ec.jpg"]}, {"tag": "Daya Research", "title": "Pelatihan & Workshop Social Mapping KSI", "meta": "24–25 September 2026", "desc": "Bersama Krakatau Sarana Infrastruktur: kelas pemetaan sosial di hari pertama, praktik langsung bersama warga di hari kedua.", "photos": ["assets/5b716c6ab63930471417f8021dd12593.jpg", "assets/4d91bb3d6f8e50adefdbe24c42e0498b.jpg", "assets/2f24296c4a6ba02ea23d4ae66e8a30d5.jpg", "assets/7e69b841ee791c927130a2156be51186.jpg", "assets/00994f4eb42e88c1ae3e843b33646454.jpg"]}]}, "wa": "6285111460080"};</script>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
