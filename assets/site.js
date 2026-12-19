@@ -29,6 +29,21 @@
     onScroll();
   }
 
+  /* ---------- menu mobile (hamburger) ---------- */
+  var tog = $('.nav-toggle');
+  if (nav && tog) {
+    var setOpen = function (on) {
+      nav.classList.toggle('nav-open', on);
+      tog.setAttribute('aria-expanded', on ? 'true' : 'false');
+      tog.setAttribute('aria-label', on ? 'Tutup menu' : 'Buka menu');
+    };
+    tog.addEventListener('click', function () { setOpen(!nav.classList.contains('nav-open')); });
+    $$('.nav-panel a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('nav-open')) { setOpen(false); tog.focus(); } });
+    document.addEventListener('click', function (e) { if (nav.classList.contains('nav-open') && !nav.contains(e.target)) setOpen(false); });
+    window.addEventListener('resize', function () { if (window.innerWidth > 960) setOpen(false); });
+  }
+
   /* ---------- popup WhatsApp ---------- */
   var waPop = $('#if-waPop');
   if (waPop) {
