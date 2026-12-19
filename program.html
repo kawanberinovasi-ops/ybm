@@ -136,6 +136,35 @@ article,figure,.card-hover,.news,.pilar-card,.thumb{animation:ybm-rise linear bo
   .wa-pop{right:16px;bottom:84px;width:280px}
   .wa-pop::after{right:22px}
 }
+
+.ybm-foot{background:linear-gradient(120deg,#0c1f5c,#0b4a9e 45%,#0a7c84 75%,#0f7a45);color:rgba(255,255,255,0.86);font-size:14px;line-height:1.6}
+.ybm-foot a{color:rgba(255,255,255,0.9);text-decoration:none}
+.ybm-foot a:hover{color:#ffffff;text-decoration:underline}
+.yf-top{max-width:1240px;margin:0 auto;padding:48px 24px 36px;display:grid;grid-template-columns:1.3fr 1fr 1.4fr;gap:40px}
+.yf-brand{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.yf-logo{width:84px;height:auto;display:block}
+.yf-brand p{margin:0}
+.yf-tag{color:#c9f59a;font-weight:800}
+.yf-ig{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 12px;border-radius:999px;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.22);font-weight:700}
+.ybm-foot .yf-ig:hover{background:rgba(255,255,255,0.2);text-decoration:none}
+.yf-h{display:block;margin:0 0 12px;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;font-size:15px;color:#ffffff}
+.yf-links{display:grid;grid-template-columns:1fr;gap:4px}
+.yf-links a{display:flex;align-items:center;min-height:36px}
+.yf-contact{display:flex;flex-direction:column;gap:12px}
+.yf-row{display:flex;gap:10px;align-items:flex-start}
+.yf-row svg{flex-shrink:0;margin-top:2px;opacity:.85}
+.yf-row a,.yf-row span{overflow-wrap:anywhere}
+.yf-bottom{border-top:1px solid rgba(255,255,255,0.18)}
+.yf-bottom-in{max-width:1240px;margin:0 auto;padding:18px 24px 100px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;font-size:13px;color:rgba(255,255,255,0.78)}
+.yf-legal{margin:0}
+.yf-powered{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.ybm-foot .yf-powered a{font-weight:800;color:#c9f59a}
+@media (max-width:900px){.yf-top{grid-template-columns:1fr 1fr}.yf-brand{grid-column:1 / -1}}
+@media (max-width:640px){
+  .yf-top{grid-template-columns:1fr;gap:28px;padding:36px 20px 28px}
+  .yf-links{grid-template-columns:1fr 1fr;column-gap:16px}
+  .yf-bottom-in{flex-direction:column;align-items:flex-start;padding:18px 20px 96px}
+}
 </style>
 </head>
 <body data-page="Program">
@@ -707,18 +736,30 @@ article,figure,.card-hover,.news,.pilar-card,.thumb{animation:ybm-rise linear bo
     </div>
   </section>
 
-  <footer class="site-foot" style="background: linear-gradient(120deg, #0c1f5c, #0b4a9e 45%, #0a7c84 75%, #0f7a45); color: rgba(255,255,255,0.86);">
-    <div style="max-width: 1240px; margin: 0 auto; padding: 40px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; font-size: 13px;">
-      <img src="assets/8f88a50d2fcfde3ae1cc83e5fed100b8.png" alt="Logo Yayasan Berdaya Mengabdi" style="width: 88px; height: auto; display: block;">
-      <div style="display: flex; flex-wrap: wrap; gap: 20px;">
-        <a href="tentang.html" style="color: rgba(255,255,255,0.86); text-decoration: none;">Tentang Kami</a>
-        <a href="team.html" style="color: rgba(255,255,255,0.86); text-decoration: none;">Our Team</a>
-        <a href="program.html" style="color: rgba(255,255,255,0.86); text-decoration: none;">Program</a>
-        <a href="kegiatan.html" style="color: rgba(255,255,255,0.86); text-decoration: none;">Berita &amp; Kegiatan</a>
-        <a href="kontak.html" style="color: rgba(255,255,255,0.86); text-decoration: none;">Kontak</a>
+  <footer class="ybm-foot site-foot">
+    <div class="yf-top">
+      <div class="yf-brand">
+        <img class="yf-logo" src="assets/logo-white.png" alt="Logo Yayasan Berdaya Mengabdi" width="84" height="60">
+        <p>Mari Berdaya, Mari Mengabdi.<br><span class="yf-tag">#DatangDariHati</span></p>
+        <a class="yf-ig" href="https://instagram.com/berdayamengabdi" target="_blank" rel="noopener"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>@berdayamengabdi</a>
       </div>
-      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px;"><a href="https://instagram.com/berdayamengabdi" target="_blank" rel="noopener" aria-label="Instagram @berdayamengabdi" style="color: rgba(255,255,255,0.86); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 44px;"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg>@berdayamengabdi</a><span>#DatangDariHati · © 2026 Yayasan Berdaya Mengabdi · Berbadan hukum · SK AHU-0013674.AH.01.04.Tahun 2026</span></div>
+      <nav aria-label="Tautan footer">
+        <span class="yf-h">Jelajahi</span>
+        <div class="yf-links"><a href="index.html">Beranda</a><a href="tentang.html">Tentang Kami</a><a href="team.html">Our Team</a><a href="program.html">Program</a><a href="kegiatan.html">Berita &amp; Kegiatan</a><a href="kontak.html">Kontak</a></div>
+      </nav>
+      <div>
+        <span class="yf-h">Kontak</span>
+        <div class="yf-contact">
+          <div class="yf-row"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:yayasanberdayamengabdi@gmail.com">yayasanberdayamengabdi@gmail.com</a></div>
+          <div class="yf-row"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="https://wa.me/6285111460080" target="_blank" rel="noopener">0851-1146-0080 (WhatsApp)</a></div>
+          <div class="yf-row"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Jl. Wonderland Palace Blok F No. 1, RT 006/RW 005, Kel. Tengah, Kec. Cibinong, Kabupaten Bogor, Jawa Barat 16914</span></div>
+        </div>
+      </div>
     </div>
+    <div class="yf-bottom"><div class="yf-bottom-in">
+      <p class="yf-legal">© 2026 Yayasan Berdaya Mengabdi · Berbadan hukum · SK AHU-0013674.AH.01.04.Tahun 2026</p>
+      <span class="yf-powered">Powered by <a href="https://www.instagram.com/campusinnovate/" target="_blank" rel="noopener">@campusinnovate</a></span>
+    </div></div>
   </footer>
   <div id="if-waPop" hidden>
     <div class="wa-pop" role="dialog" aria-label="Chat dengan Yayasan Berdaya Mengabdi lewat WhatsApp">
