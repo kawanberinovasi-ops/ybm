@@ -182,7 +182,13 @@ article,figure,.card-hover,.news,.pilar-card,.thumb{animation:ybm-rise linear bo
   .nav-panel a[aria-current="page"]::after{content:"";width:8px;height:8px;border-radius:999px;background:linear-gradient(135deg,#0b57b0,#18a058)}
   .nav-panel .nav-panel-cta{margin-top:10px;justify-content:center;gap:8px;color:#ffffff !important;font-weight:800;background:linear-gradient(110deg,#0b57b0,#0a8f97 55%,#18a058);box-shadow:0 10px 24px rgba(10,124,132,0.28)}
 }
+.num-row{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;column-gap:44px;row-gap:22px;padding-top:14px}
+.num-row .num-item{flex-direction:column;align-items:flex-start;gap:8px}
+.num-row .num-big{font-size:46px}
 @media (max-width:640px){
+  .num-row{grid-template-columns:repeat(2,auto);column-gap:32px}
+  .num-row .num-big{font-size:40px}
+  .glow-ball2{display:none}
   .wa-fab{width:56px;min-width:56px;height:56px;padding:0;justify-content:center;right:16px;bottom:16px}
   .wa-label{display:none}
   .wa-pop{right:16px;bottom:84px;width:280px}
@@ -262,7 +268,7 @@ article,figure,.card-hover,.news,.pilar-card,.thumb{animation:ybm-rise linear bo
     <div aria-hidden="true" class="hero-blob" style="right: -140px; bottom: -200px; width: 560px; height: 560px; background: rgba(110,150,255,0.2);"></div>
     <div aria-hidden="true" class="hero-blob hero-blob2" style="left: -100px; top: 120px; width: 380px; height: 380px; background: rgba(24,168,107,0.22);"></div>
     <div aria-hidden="true" class="glow-ball" style="right: 22%; top: 96px; width: 110px; height: 110px;"></div>
-    <div aria-hidden="true" class="glow-ball glow-ball2" style="left: 40%; bottom: 150px; width: 64px; height: 64px;"></div>
+    <div aria-hidden="true" class="glow-ball glow-ball2" style="left: 63%; bottom: 120px; width: 64px; height: 64px;"></div>
     <div aria-hidden="true" class="orb drift-a" style="width: 360px; height: 360px; left: -120px; top: 30px;"></div>
     <div aria-hidden="true" class="orb drift-b" style="width: 230px; height: 230px; right: 3%; top: 10px;"></div>
     <div aria-hidden="true" class="orb drift-c" style="width: 130px; height: 130px; left: 46%; top: 60%;"></div>
@@ -291,7 +297,7 @@ article,figure,.card-hover,.news,.pilar-card,.thumb{animation:ybm-rise linear bo
         </div>
 
         <!-- Infografis -->
-        <div style="display: flex; flex-wrap: wrap; gap: 14px 36px; padding-top: 14px;">
+        <div class="num-row">
           <div class="num-item" style="animation-delay: 0s;"><span class="num-big" data-count="n1">17.000+</span><span class="num-lbl">Relawan &amp; penerima<br>manfaat 2019–2026</span></div>
           <div class="num-item" style="animation-delay: -1.2s;"><span class="num-big" data-count="n2">11.000+</span><span class="num-lbl">Relawan<br>sejak 2019</span></div>
           <div class="num-item" style="animation-delay: -2.4s;"><span class="num-big" data-count="n3">4</span><span class="num-lbl">Bidang<br>program</span></div>
